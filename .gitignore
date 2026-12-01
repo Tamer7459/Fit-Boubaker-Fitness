@@ -46,3 +46,7 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Firebase service accounts / API keys — keep these LOCAL only, never commit
+google-services.json
+android/app/google-services.json
