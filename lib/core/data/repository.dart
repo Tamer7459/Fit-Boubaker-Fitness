@@ -475,10 +475,16 @@ class Repository extends ChangeNotifier {
     final presentIds = todayVisits.map((a) => a.memberId).toSet();
     final presentToday = all.where((m) => presentIds.contains(m.id)).toList();
 
+    final activeIds = active.map((m) => m.id).toSet();
+
     final monthPays =
-        pays.where((p) => !p.paidAt.isBefore(startOfMonth)).toList();
+        pays.where((p) =>
+            !p.paidAt.isBefore(startOfMonth) && activeIds.contains(p.memberId))
+        .toList();
     final todayPays =
-        pays.where((p) => !p.paidAt.isBefore(startOfDay)).toList();
+        pays.where((p) =>
+            !p.paidAt.isBefore(startOfDay) && activeIds.contains(p.memberId))
+        .toList();
     final byDay = <String, num>{};
     for (final p in monthPays) {
       final key = '${p.paidAt.day}';
