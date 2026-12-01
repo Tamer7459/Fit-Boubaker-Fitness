@@ -4,7 +4,6 @@ import 'package:provider/provider.dart';
 import '../../core/l10n/settings_controller.dart';
 import '../../core/theme/colors.dart';
 import '../../widgets/animated_press_button.dart';
-import '../../widgets/badge_logo.dart';
 import 'auth_controller.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -66,7 +65,28 @@ class _LoginScreenState extends State<LoginScreen> {
             child: SingleChildScrollView(
               padding: const EdgeInsets.symmetric(horizontal: 26, vertical: 24),
               child: Column(mainAxisSize: MainAxisSize.min, children: [
-                const BadgeLogo(size: 104),
+                Container(
+                  width: 104,
+                  height: 104,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    boxShadow: [
+                      BoxShadow(
+                        color: Colors.black38,
+                        blurRadius: 18,
+                        offset: Offset(0, 6),
+                      ),
+                    ],
+                  ),
+                  child: ClipOval(
+                    child: Image.asset(
+                      'assets/photo.jpg',
+                      fit: BoxFit.cover,
+                      width: 104,
+                      height: 104,
+                    ),
+                  ),
+                ),
                 const SizedBox(height: 18),
                 Text(
                   context.t('appName'),

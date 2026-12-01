@@ -13,6 +13,7 @@ import '../../widgets/ring_progress.dart';
 import '../../widgets/status_chip.dart';
 import '../members/add_member_screen.dart';
 import '../members/member_detail_screen.dart';
+import '../auth/auth_controller.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -151,6 +152,14 @@ class _HomeScreenState extends State<HomeScreen> {
 
   Widget _header(BuildContext context) {
     final dark = Theme.of(context).brightness == Brightness.dark;
+    final auth = context.watch<AuthController>();
+    final accountName = (auth.user?.displayName ?? '').trim();
+    final name = accountName.isNotEmpty ? accountName : 'بوبكر';
+    final greeting = context.settings.lang == 'ar'
+        ? 'أهلاً $name 👋'
+        : context.settings.lang == 'fr'
+            ? 'Bienvenue $name 👋'
+            : 'Welcome $name 👋';
     return Row(
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
@@ -158,7 +167,7 @@ class _HomeScreenState extends State<HomeScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(context.t('hello'),
+              Text(greeting,
                   style: const TextStyle(
                       fontSize: 27, fontWeight: FontWeight.w800, height: 1.15)),
               const SizedBox(height: 4),
