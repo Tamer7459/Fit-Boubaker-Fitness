@@ -8,14 +8,14 @@
 
 > ✅ **نسخة APK مبنية ومُرفقة بحالة الإصدار `v1.0.0` — جاهزة للتحميل مباشرة على هاتف Android:**
 
-[![Download APK](https://img.shields.io/badge/Download-APK-00C896?style=for-the-badge&logo=googleplay)](https://github.com/Tamer7459/Fit-Boubaker-Fitness/releases/download/v1.0.2/Fit-Boubaker.Fitness.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-00C896?style=for-the-badge&logo=googleplay)](https://github.com/Tamer7459/Fit-Boubaker-Fitness/releases/download/v1.0.3/Fit-Boubaker.Fitness.apk)
 
 **رابط التحميل المباشر:**
 ```
-https://github.com/Tamer7459/Fit-Boubaker-Fitness/releases/download/v1.0.2/Fit-Boubaker.Fitness.apk
+https://github.com/Tamer7459/Fit-Boubaker-Fitness/releases/download/v1.0.3/Fit-Boubaker.Fitness.apk
 ```
 
-> ✅ آخر إصدار منقول: **v1.0.2** — ترحيب مترجّع بالفرنسية والإنجليزية والعربية + لوغو شاشة الدخول بصورة البريد + اسم ترحيب تلقائي.
+> ✅ آخر إصدار منقول: **v1.0.3** — تمت إعادة اللوغو إلى الشعار القديم (`badge.png`).
 
 > ⚠️ عند فتح ملف `.apk` على الهاتف: **Settings → Install unknown apps → Allow install from this source** (مطلوب لأمان Google).
 
