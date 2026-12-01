@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FIT-BOUBAKER"
+        android:textColor="#B3FFFFFF"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/w_revenue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="0 DA"
+        android:textColor="#FFFFFF"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom"
+        android:orientation="horizontal">
+
+        <LinearLayout style="@style/FitStat">
+            <TextView android:id="@+id/w_active" style="@style/FitStatNum" android:textColor="#34D399" />
+            <TextView style="@style/FitStatLabel" android:text="Active" />
+        </LinearLayout>
+        <LinearLayout style="@style/FitStat">
+            <TextView android:id="@+id/w_expiring" style="@style/FitStatNum" android:textColor="#FBBF24" />
+            <TextView style="@style/FitStatLabel" android:text="Soon" />
+        </LinearLayout>
+        <LinearLayout style="@style/FitStat">
+            <TextView android:id="@+id/w_expired" style="@style/FitStatNum" android:textColor="#FB7185" />
+            <TextView style="@style/FitStatLabel" android:text="Expired" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

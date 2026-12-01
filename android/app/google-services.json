@@ -1,0 +1,47 @@
+﻿{
+  "project_info": {
+    "project_number": "1090442122528",
+    "project_id": "fit-boubaker-fitness-16f74",
+    "storage_bucket": "fit-boubaker-fitness-16f74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090442122528:android:6bb3991cb4f2e1d1e23345",
+        "android_client_info": {
+          "package_name": "com.fitboubaker.gym"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1090442122528-ivuatb8urfr4k0tu4nka1bdi2hejn8jn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fitboubaker.gym",
+            "certificate_hash": "67f2b84a71344aca1555d1206e39d8c4207f890e"
+          }
+        },
+        {
+          "client_id": "1090442122528-77o180icgs97egilg3gar1aijfu8qt0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFD1BxwEXywMUU6ar4olSj8usg4J2rc7Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1090442122528-77o180icgs97egilg3gar1aijfu8qt0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
