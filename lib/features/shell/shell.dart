@@ -149,15 +149,15 @@ class _Settings extends StatelessWidget {
         GlassCard(
           padding: const EdgeInsets.all(16),
           child: Row(children: [
-            Container(
-              width: 48,
-              height: 48,
-              decoration: BoxDecoration(
-                gradient: Brand.gradient(context),
-                shape: BoxShape.circle,
-              ),
-              child: const Icon(Icons.admin_panel_settings,
-                  color: Colors.white, size: 24),
+            CircleAvatar(
+              radius: 24,
+              backgroundImage: context.read<AuthController>().user?.photoURL != null
+                  ? NetworkImage(context.read<AuthController>().user!.photoURL!)
+                  : const AssetImage('assets/logo/badge.png') as ImageProvider,
+              backgroundColor: Brand.primary(context).withValues(alpha: .15),
+              child: context.read<AuthController>().user?.photoURL == null
+                  ? const Icon(Icons.person_rounded, size: 26, color: Colors.white)
+                  : null,
             ),
             const SizedBox(width: 14),
             Expanded(

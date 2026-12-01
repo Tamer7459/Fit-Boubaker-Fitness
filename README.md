@@ -8,14 +8,14 @@
 
 > ✅ **نسخة APK مبنية ومُرفقة بحالة الإصدار `v1.0.0` — جاهزة للتحميل مباشرة على هاتف Android:**
 
-[![Download APK](https://img.shields.io/badge/Download-APK-00C896?style=for-the-badge&logo=googleplay)](https://github.com/Tamer7459/Fit-Boubaker-Fitness/releases/download/v1.0.4/Fit-Boubaker.Fitness.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-00C896?style=for-the-badge&logo=googleplay)](https://github.com/Tamer7459/Fit-Boubaker-Fitness/releases/download/v1.0.5/Fit-Boubaker.Fitness.apk)
 
 **رابط التحميل المباشر:**
 ```
-https://github.com/Tamer7459/Fit-Boubaker-Fitness/releases/download/v1.0.4/Fit-Boubaker.Fitness.apk
+https://github.com/Tamer7459/Fit-Boubaker-Fitness/releases/download/v1.0.5/Fit-Boubaker.Fitness.apk
 ```
 
-> ✅ آخر إصدار منقول: **v1.0.4** — تم استعادة مفتاح Firebase API Prokey محلياً لحل مشكلة "API key not valid" عند تسجيل الدخول. الملفات `google-services.json` لم تعد تُرفع إلى GitHub (أُضيفت إلى `.gitignore`) للحفاظ على أمان مفتاحك.
+> ✅ آخر إصدار منقول: **v1.0.5** — صفحة الإعدادات:avatar أصبح صورة حساب الإيميل (من Google/Firebase) بدلاً من أيقونة الدرع.
 
 > ⚠️ عند فتح ملف `.apk` على الهاتف: **Settings → Install unknown apps → Allow install from this source** (مطلوب لأمان Google).
 
